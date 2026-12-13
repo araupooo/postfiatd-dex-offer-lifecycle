@@ -1,0 +1,559 @@
+{
+  "anchors": [
+    {
+      "file": "include/xrpl/protocol/detail/transactions.macro",
+      "label": "offer create tx",
+      "line": 147
+    },
+    {
+      "file": "include/xrpl/protocol/detail/transactions.macro",
+      "label": "offer cancel tx",
+      "line": 163
+    },
+    {
+      "file": "include/xrpl/protocol/detail/ledger_entries.macro",
+      "label": "ltOFFER",
+      "line": 245
+    },
+    {
+      "file": "include/xrpl/protocol/detail/ledger_entries.macro",
+      "label": "ltDIR_NODE",
+      "line": 180
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "tfPassive",
+      "line": 98
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "tfImmediateOrCancel",
+      "line": 99
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "tfFillOrKill",
+      "line": 100
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "tfSell",
+      "line": 101
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "tfHybrid",
+      "line": 102
+    },
+    {
+      "file": "include/xrpl/protocol/TxFlags.h",
+      "label": "offer mask",
+      "line": 103
+    },
+    {
+      "file": "include/xrpl/protocol/LedgerFormats.h",
+      "label": "lsfPassive",
+      "line": 154
+    },
+    {
+      "file": "include/xrpl/protocol/LedgerFormats.h",
+      "label": "lsfSell",
+      "line": 155
+    },
+    {
+      "file": "include/xrpl/protocol/LedgerFormats.h",
+      "label": "lsfHybrid",
+      "line": 156
+    },
+    {
+      "file": "include/xrpl/protocol/Quality.h",
+      "label": "QUALITY_ONE",
+      "line": 102
+    },
+    {
+      "file": "include/xrpl/protocol/Quality.h",
+      "label": "minTickSize",
+      "line": 116
+    },
+    {
+      "file": "include/xrpl/protocol/Quality.h",
+      "label": "maxTickSize",
+      "line": 117
+    },
+    {
+      "file": "include/xrpl/protocol/Quality.h",
+      "label": "quality inverse comment",
+      "line": 105
+    },
+    {
+      "file": "src/libxrpl/protocol/Quality.cpp",
+      "label": "quality increment decrements",
+      "line": 44
+    },
+    {
+      "file": "src/libxrpl/protocol/Quality.cpp",
+      "label": "quality round mod",
+      "line": 208
+    },
+    {
+      "file": "src/libxrpl/ledger/View.cpp",
+      "label": "hasExpired boundary",
+      "line": 180
+    },
+    {
+      "file": "src/libxrpl/ledger/View.cpp",
+      "label": "offerDelete owner count",
+      "line": 1975
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "domain gate",
+      "line": 50
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "hybrid mask gate",
+      "line": 65
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "hybrid needs domain",
+      "line": 76
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "ioc fok both",
+      "line": 84
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "expiration zero",
+      "line": 90
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "cancel seq zero",
+      "line": 97
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "xrp xrp redundant",
+      "line": 111
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "iou iou redundant",
+      "line": 129
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "bad currency",
+      "line": 135
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "bad issuer",
+      "line": 142
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "preclaim unfunded",
+      "line": 182
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "preclaim cancel seq",
+      "line": 188
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "expired depositpreauth gate",
+      "line": 203
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "domain membership",
+      "line": 225
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "flowcross unfunded recheck",
+      "line": 340
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "transfer rate sendmax",
+      "line": 351
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "passive threshold increment",
+      "line": 370
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "sell deliver native max",
+      "line": 397
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "sell deliver iou half max",
+      "line": 405
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "partial payment not fok",
+      "line": 417
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "removable offers delete",
+      "line": 426
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "reduced offers fix",
+      "line": 486
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "cancel before expiry",
+      "line": 613
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "tick size init max",
+      "line": 653
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "tick rounded zero",
+      "line": 686
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "fully crossed",
+      "line": 765
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "fok killed fix1578",
+      "line": 798
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "ioc killed feature",
+      "line": 808
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "reserve owner plus one",
+      "line": 823
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "insuf reserve",
+      "line": 831
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "original rate book",
+      "line": 878
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CreateOffer.cpp",
+      "label": "owner count increment",
+      "line": 859
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CancelOffer.cpp",
+      "label": "cancel missing sequence",
+      "line": 33
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CancelOffer.cpp",
+      "label": "cancel seq invalid",
+      "line": 52
+    },
+    {
+      "file": "src/xrpld/app/tx/detail/CancelOffer.cpp",
+      "label": "cancel missing offer success",
+      "line": 79
+    },
+    {
+      "file": "src/xrpld/rpc/detail/Handler.cpp",
+      "label": "account_offers rpc",
+      "line": 95
+    },
+    {
+      "file": "src/xrpld/rpc/detail/Handler.cpp",
+      "label": "book_offers rpc",
+      "line": 100
+    },
+    {
+      "file": "include/xrpl/protocol/detail/features.macro",
+      "label": "PermissionedDEX feature",
+      "line": 50
+    },
+    {
+      "file": "include/xrpl/protocol/detail/features.macro",
+      "label": "ImmediateOfferKilled feature",
+      "line": 93
+    },
+    {
+      "file": "include/xrpl/protocol/detail/features.macro",
+      "label": "fix1578 feature",
+      "line": 116
+    }
+  ],
+  "constants": {
+    "QUALITY_ONE": 1000000000,
+    "maxTickSize": 16,
+    "minTickSize": 3
+  },
+  "features": [
+    {
+      "kind": "FEATURE",
+      "name": "PermissionedDEX",
+      "supported": "yes",
+      "vote": "DefaultNo"
+    },
+    {
+      "kind": "FIX",
+      "name": "ReducedOffersV2",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    },
+    {
+      "kind": "FIX",
+      "name": "ReducedOffersV1",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    },
+    {
+      "kind": "FEATURE",
+      "name": "ImmediateOfferKilled",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    },
+    {
+      "kind": "FIX",
+      "name": "1578",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    },
+    {
+      "kind": "FEATURE",
+      "name": "DepositPreauth",
+      "supported": "yes",
+      "vote": "DefaultYes"
+    }
+  ],
+  "flags": {
+    "lsfHybrid": 262144,
+    "lsfPassive": 65536,
+    "lsfSell": 131072,
+    "tfFillOrKill": 262144,
+    "tfHybrid": 1048576,
+    "tfImmediateOrCancel": 131072,
+    "tfPassive": 65536,
+    "tfSell": 524288
+  },
+  "input_files": [
+    "include/xrpl/protocol/detail/transactions.macro",
+    "include/xrpl/protocol/detail/ledger_entries.macro",
+    "include/xrpl/protocol/detail/features.macro",
+    "include/xrpl/protocol/TxFlags.h",
+    "include/xrpl/protocol/LedgerFormats.h",
+    "include/xrpl/protocol/Quality.h",
+    "include/xrpl/protocol/TER.h",
+    "src/libxrpl/protocol/Quality.cpp",
+    "src/libxrpl/ledger/View.cpp",
+    "src/xrpld/app/tx/detail/CreateOffer.cpp",
+    "src/xrpld/app/tx/detail/CancelOffer.cpp",
+    "src/xrpld/rpc/detail/Handler.cpp"
+  ],
+  "ledger_entries": [
+    {
+      "code": "0x0064",
+      "fields": [
+        {
+          "field": "sfOwner",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfTakerPaysCurrency",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfTakerPaysIssuer",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfTakerGetsCurrency",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfTakerGetsIssuer",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfExchangeRate",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfIndexes",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfRootIndex",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfIndexNext",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfIndexPrevious",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfNFTokenID",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfPreviousTxnID",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfPreviousTxnLgrSeq",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfDomainID",
+          "requirement": "soeOPTIONAL"
+        }
+      ],
+      "name": "DirectoryNode",
+      "type": "ltDIR_NODE"
+    },
+    {
+      "code": "0x006f",
+      "fields": [
+        {
+          "field": "sfAccount",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfSequence",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfTakerPays",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfTakerGets",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfBookDirectory",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfBookNode",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfOwnerNode",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfPreviousTxnID",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfPreviousTxnLgrSeq",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfExpiration",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfDomainID",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfAdditionalBooks",
+          "requirement": "soeOPTIONAL"
+        }
+      ],
+      "name": "Offer",
+      "type": "ltOFFER"
+    }
+  ],
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "result_codes": [
+    "temINVALID_FLAG",
+    "temBAD_EXPIRATION",
+    "temBAD_SEQUENCE",
+    "temBAD_AMOUNT",
+    "temBAD_OFFER",
+    "temREDUNDANT",
+    "temBAD_CURRENCY",
+    "temBAD_ISSUER",
+    "tecFROZEN",
+    "tecUNFUNDED_OFFER",
+    "tecEXPIRED",
+    "tecNO_PERMISSION",
+    "tecKILLED",
+    "tecINSUF_RESERVE_OFFER",
+    "tecDIR_FULL",
+    "tefINTERNAL"
+  ],
+  "rpc": [
+    "account_offers",
+    "book_offers"
+  ],
+  "transactions": [
+    {
+      "code": 7,
+      "fields": [
+        {
+          "field": "sfTakerPays",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfTakerGets",
+          "requirement": "soeREQUIRED"
+        },
+        {
+          "field": "sfExpiration",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfOfferSequence",
+          "requirement": "soeOPTIONAL"
+        },
+        {
+          "field": "sfDomainID",
+          "requirement": "soeOPTIONAL"
+        }
+      ],
+      "name": "OfferCreate",
+      "type": "ttOFFER_CREATE"
+    },
+    {
+      "code": 8,
+      "fields": [
+        {
+          "field": "sfOfferSequence",
+          "requirement": "soeREQUIRED"
+        }
+      ],
+      "name": "OfferCancel",
+      "type": "ttOFFER_CANCEL"
+    }
+  ]
+}

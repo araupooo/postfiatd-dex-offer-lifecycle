@@ -1,0 +1,14 @@
+extract_inventory: pinned commit 0085a1ff885d6a446369cf73a4430f75af22be55
+extract_inventory: input files 12
+extract_inventory: constants 3 asserted
+extract_inventory: constant QUALITY_ONE=1000000000
+extract_inventory: constant maxTickSize=16
+extract_inventory: constant minTickSize=3
+extract_inventory: transactions 2 codes [7, 8]
+extract_inventory: ledger entries 2 ['ltDIR_NODE', 'ltOFFER']
+extract_inventory: feature rows 6
+extract_inventory: flags 8
+extract_inventory: result codes 16 ['temINVALID_FLAG', 'temBAD_EXPIRATION', 'temBAD_SEQUENCE', 'temBAD_AMOUNT', 'temBAD_OFFER', 'temREDUNDANT', 'temBAD_CURRENCY', 'temBAD_ISSUER', 'tecFROZEN', 'tecUNFUNDED_OFFER', 'tecEXPIRED', 'tecNO_PERMISSION', 'tecKILLED', 'tecINSUF_RESERVE_OFFER', 'tecDIR_FULL', 'tefINTERNAL']
+extract_inventory: rpc ['account_offers', 'book_offers']
+extract_inventory: anchors 61 resolved
+extract_inventory: ALL CHECKS PASSED
