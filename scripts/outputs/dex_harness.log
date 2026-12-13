@@ -1,0 +1,186 @@
+case 001 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=tesSUCCESS expected=tesSUCCESS PASS sha256=28cf3aca6ce5a4c8a04a7c58d51b5e73370efc95e3aec30f9ee81b2ab3353bd6
+case 002 offer_preflight inputs=hybrid=1 domain=0 ioc=0 fok=0 exp=None cancel=None pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=temINVALID_FLAG expected=temINVALID_FLAG PASS sha256=a35d3fc0892ca83947245562844d0bd560b61d32b2b83b4bbf95823b2b5e6e45
+case 003 offer_preflight inputs=hybrid=1 domain=1 ioc=0 fok=0 exp=None cancel=None pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=tesSUCCESS expected=tesSUCCESS PASS sha256=9eb05f7163f8bf66463cd8292b1e0d971dc267740391904f98b0d44a27398c18
+case 004 offer_preflight inputs=hybrid=0 domain=0 ioc=1 fok=1 exp=None cancel=None pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=temINVALID_FLAG expected=temINVALID_FLAG PASS sha256=6a472058d5afe7660996becad5802e4103f5c00eed48906f2d2ed29d87f7c2cd
+case 005 offer_preflight inputs=hybrid=0 domain=0 ioc=1 fok=0 exp=None cancel=None pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=tesSUCCESS expected=tesSUCCESS PASS sha256=90eb6d880a26b38b3a9d6e573227b0132f97dd67d75b76e702353947f45f0ecc
+case 006 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=1 exp=None cancel=None pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=tesSUCCESS expected=tesSUCCESS PASS sha256=fc5c668053ead938c83bff75ed39b63e353d7bc124af4150033332f18c1eb716
+case 007 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=0 cancel=None pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=temBAD_EXPIRATION expected=temBAD_EXPIRATION PASS sha256=57ad861e84cf4cfd17c4334370aeb69914f9b1a7b6102c3c5623133aacfb292f
+case 008 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=1 cancel=None pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=tesSUCCESS expected=tesSUCCESS PASS sha256=e39aa15adf23c508989f600ea3af5902dc6d1955312d3a985a2032d032d6339b
+case 009 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=0 pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=temBAD_SEQUENCE expected=temBAD_SEQUENCE PASS sha256=129fa90efaffd0ed736872415cc7dce4352b0cbbf621512c684363dc838a8cf2
+case 010 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=1 pays=100 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=tesSUCCESS expected=tesSUCCESS PASS sha256=6c0d5f5ae4b2247f86187f3a94f53b3442faf77e1cc4c4c42265d4f1396449f4
+case 011 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=100 gets=50 paysNative=1 getsNative=1 same=0 badCur=0 badIss=0 result=temBAD_OFFER expected=temBAD_OFFER PASS sha256=0668131c94f7c381207d4d028300fbcc6561a6269da0d4cfebcb81da1a2f2e34
+case 012 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=0 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=temBAD_OFFER expected=temBAD_OFFER PASS sha256=ee409841c7b292992e1818f8daabaca3ba321b8f56123760549a605fe1376e73
+case 013 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=100 gets=0 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=temBAD_OFFER expected=temBAD_OFFER PASS sha256=ab08b83c4614d8c8a1fc2dd5594991f55c540221eae9827a2d216033462e6820
+case 014 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=-1 gets=50 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=temBAD_OFFER expected=temBAD_OFFER PASS sha256=9aca1669f34ce948639bc2535a1f8cf981fa7ac646a771e30d24ad35ec45e678
+case 015 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=100 gets=-1 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=temBAD_OFFER expected=temBAD_OFFER PASS sha256=aa2f377873f46242f8e697f7b987b8eae76a2e8e3891976fd7f91521d1f167e6
+case 016 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=100 gets=50 paysNative=0 getsNative=0 same=1 badCur=0 badIss=0 result=temREDUNDANT expected=temREDUNDANT PASS sha256=2db96568d0798c2864fac7f065cc9c208a680824b7b2d948fbdd3301b9626ffb
+case 017 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=100 gets=50 paysNative=0 getsNative=0 same=0 badCur=1 badIss=0 result=temBAD_CURRENCY expected=temBAD_CURRENCY PASS sha256=2287d51fc71a6166b574201fe6bedde460d83c1b1aad1b0d2fb8706b65088e77
+case 018 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=100 gets=50 paysNative=0 getsNative=0 same=0 badCur=0 badIss=1 result=temBAD_ISSUER expected=temBAD_ISSUER PASS sha256=7b0f2f87f3aac1d7b2d6b64e0cb7b646e08ad24901470eda8b25a979f94f7687
+case 019 offer_preflight inputs=hybrid=1 domain=0 ioc=1 fok=1 exp=0 cancel=0 pays=0 gets=0 paysNative=1 getsNative=1 same=1 badCur=1 badIss=1 result=temINVALID_FLAG expected=temINVALID_FLAG PASS sha256=59f254de22f80a6b0ab0f1284588903362ef60444fcaafe6a62f6070cce9b717
+case 020 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=0 cancel=None pays=0 gets=0 paysNative=1 getsNative=1 same=0 badCur=0 badIss=0 result=temBAD_EXPIRATION expected=temBAD_EXPIRATION PASS sha256=eee09473529c08accc910bce7ce648acfc96d3c6a1bf2df93837bd81e38534f5
+case 021 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=0 gets=0 paysNative=1 getsNative=1 same=0 badCur=0 badIss=0 result=temBAD_OFFER expected=temBAD_OFFER PASS sha256=b3210f177224172165c61d9010e62f6bcb86847c0e348e27ff475d077c854d5e
+case 022 offer_preflight inputs=hybrid=0 domain=0 ioc=0 fok=0 exp=None cancel=None pays=1 gets=1 paysNative=0 getsNative=1 same=0 badCur=0 badIss=0 result=tesSUCCESS expected=tesSUCCESS PASS sha256=18edc26f210add1cccc616426c56237a9a59cc9701bb6f7b1960b462a27e310a
+case 023 offer_preflight_legalnet inputs=legalNet=0 paysNative=1 getsNative=1 result=temBAD_AMOUNT expected=temBAD_AMOUNT PASS sha256=237477637ad80fde12cd42141134e2e09ce9e6996098a2071d47dcb116706402
+case 024 offer_preflight_legalnet inputs=legalNet=0 paysNative=0 getsNative=1 result=temBAD_AMOUNT expected=temBAD_AMOUNT PASS sha256=a9e85dc0b6f9db7efa62f98634c9156370e5f08b03710ae5f69dd1e30afec39b
+case 025 offer_preflight_legalnet inputs=legalNet=1 paysNative=0 getsNative=1 result=tesSUCCESS expected=tesSUCCESS PASS sha256=6dbc19af5057273c8be392cb46f7657a2e013439d27a8b7bf5b0a3b3a12e3f5f
+case 026 quality_logical inputs=pays=100 gets=50 result=logical=1/2 decodedRate=2 expected=logical=1/2 decodedRate=2 PASS sha256=efa425f38b91d8eb0c583bdaacf55c9272ecfdc7b232c976a535cc131c599fe6
+case 027 quality_logical inputs=pays=50 gets=100 result=logical=2 decodedRate=1/2 expected=logical=2 decodedRate=1/2 PASS sha256=e2faa4c343a6168ed805163038cd33273a98609f85c31a9e1f83efc96f59b6c1
+case 028 quality_logical inputs=pays=3 gets=1 result=logical=1/3 decodedRate=3 expected=logical=1/3 decodedRate=3 PASS sha256=6a6347b4774f08a241071ce238989db37d2faedd82fd80e8f5f94a5d4d4c53e8
+case 029 quality_logical inputs=pays=1 gets=3 result=logical=3 decodedRate=1/3 expected=logical=3 decodedRate=1/3 PASS sha256=33a0133487d833bffce4c4be5b94dc4815306c0773c83e6bde412260694e4d03
+case 030 quality_logical inputs=pays=1000 gets=1 result=logical=1/1000 decodedRate=1000 expected=logical=1/1000 decodedRate=1000 PASS sha256=b3f2b1164c41c84a735c818a21b32768399c39e8e8d039449078e514382ce0e7
+case 031 quality_logical inputs=pays=7 gets=7 result=logical=1 decodedRate=1 expected=logical=1 decodedRate=1 PASS sha256=114a43f0aafd3df21683e14afc11eed5ba6ee377488cf8e64e1306656bff8f32
+case 032 quality_logical inputs=pays=200 gets=150 result=logical=3/4 decodedRate=4/3 expected=logical=3/4 decodedRate=4/3 PASS sha256=d2d33b2aed959b8b07f06d1d880fff6639ab484177e45fea703c72d2b9787155
+case 033 quality_logical inputs=pays=9 gets=6 result=logical=2/3 decodedRate=3/2 expected=logical=2/3 decodedRate=3/2 PASS sha256=d6c49c9c33ccf026a25f1657e219b21782f1bc63b355d85226794de5520aaf42
+case 034 quality_ordering inputs=rates=[Fraction(1, 2), Fraction(2, 1), Fraction(1, 1)] result=[Fraction(2, 1), Fraction(1, 1), Fraction(1, 2)] expected=[Fraction(2, 1), Fraction(1, 1), Fraction(1, 2)] PASS sha256=70a367e60532dbc28cbf608fda62848099be7353852c3ba30a4082909a0ee844
+case 035 quality_ordering inputs=rates=[Fraction(1, 3), Fraction(1, 2)] result=[Fraction(1, 2), Fraction(1, 3)] expected=[Fraction(1, 2), Fraction(1, 3)] PASS sha256=bb9e3b1f789b629c4bf8150597bcda587b27bd87ff206c59a8931bbb64001712
+case 036 quality_ordering inputs=rates=[Fraction(5, 1), Fraction(5, 1)] result=[Fraction(5, 1), Fraction(5, 1)] expected=[Fraction(5, 1), Fraction(5, 1)] PASS sha256=6a6a2321091d890d481bc4be01bdb343fc33a10eb140bd6f45bf00a82ea8ab71
+case 037 quality_ordering inputs=rates=[Fraction(1, 100), Fraction(1, 10), Fraction(1, 1000)] result=[Fraction(1, 10), Fraction(1, 100), Fraction(1, 1000)] expected=[Fraction(1, 10), Fraction(1, 100), Fraction(1, 1000)] PASS sha256=9d6c88a2eb6a999a53fe3b41b89bc6e793911b8835675a89c1437e1f266cae0c
+case 038 passive_threshold inputs=passive=0 counterRate=1 thresholdRate=1 result=cross expected=cross PASS sha256=513d42302fbb864366afe151238c6561e26f9b12aec99227c342dbfe2decb524
+case 039 passive_threshold inputs=passive=1 counterRate=1 thresholdRate=1 result=no_cross expected=no_cross PASS sha256=6239538322fb91cf08e70338b8efc9a12b831c876d5225edb72b423cc3d9a43e
+case 040 passive_threshold inputs=passive=1 counterRate=2 thresholdRate=1 result=cross expected=cross PASS sha256=0631116f3d95151e42fc009a1f9f8c90d83a66a1dd2b2d738cdcf006ecfe8584
+case 041 passive_threshold inputs=passive=1 counterRate=1/2 thresholdRate=1 result=no_cross expected=no_cross PASS sha256=d9351d38a81427bbc0ea6ea10402bfd1a495405cc99c658c74b24e3121e73dfb
+case 042 passive_threshold inputs=passive=0 counterRate=1/2 thresholdRate=1 result=no_cross expected=no_cross PASS sha256=b6dc94ae9d6947ea1b1155704df4fa8871ca51fc6bbcdde1ddf82f2d07d767a1
+case 043 passive_threshold inputs=passive=0 counterRate=3/2 thresholdRate=1 result=cross expected=cross PASS sha256=30c9f311aaff2a9414461a950d8d0c0300ebc5c580a9a68150055c4fcb08f17c
+case 044 tick_round_mantissa inputs=mantissa=1234567890123456 digits=16 result=1234567890123456 expected=1234567890123456 PASS sha256=f26882fa220e70f459c5b9c92388fe2faa0eedd25afed0c457103de55c92e59e
+case 045 tick_round_mantissa inputs=mantissa=1234567890123456 digits=15 result=1234567890123460 expected=1234567890123460 PASS sha256=ff9cda7cb1123735c8edb6928c80cba39089305ad6cee3fe89a7ea86686b13b9
+case 046 tick_round_mantissa inputs=mantissa=1234567890123456 digits=3 result=1240000000000000 expected=1240000000000000 PASS sha256=228038503231bd905c62e35aed0f5cce516f30d007fd7fcdf7922b209cab24c9
+case 047 tick_round_mantissa inputs=mantissa=1000000000000000 digits=3 result=1000000000000000 expected=1000000000000000 PASS sha256=77030b16ec82fc0b0ed8eff49804ab7fa54b48a4d03b83a6db3349cbdea5a27f
+case 048 tick_round_mantissa inputs=mantissa=1000000000000001 digits=3 result=1010000000000000 expected=1010000000000000 PASS sha256=d97f52926461c886a3085534b9a15e534f4ad12bcf8dd037f25854da82982142
+case 049 tick_round_mantissa inputs=mantissa=9999999999999999 digits=3 result=10000000000000000 expected=10000000000000000 PASS sha256=d5a2ea72dee4c5e34ee595fbf6c322c5614303e74cef1254ffb9cb2f9e97680a
+case 050 tick_round_mantissa inputs=mantissa=1500000000000000 digits=4 result=1500000000000000 expected=1500000000000000 PASS sha256=9dc6a2008a0ab565c618f292b1b8c222df01eb077ece20422411c2e02c4fb847
+case 051 tick_round_mantissa inputs=mantissa=1500000000000001 digits=4 result=1501000000000000 expected=1501000000000000 PASS sha256=f07647cc911b82439077ffa55ab1e4613f9765827a9f111c82132a23e09b628d
+case 052 tick_round_mantissa inputs=mantissa=1234567890123456 digits=8 result=1234567900000000 expected=1234567900000000 PASS sha256=36de580721a41bc73d1e19591b76a054947faa79eb426ed115aa96a1d79250ba
+case 053 tick_size_min inputs=paysTick=None getsTick=None result=16 expected=16 PASS sha256=b2fc24d0d2743db01235de3f5b6a0246c40e8c68db739f86390b1e961222baec
+case 054 tick_size_min inputs=paysTick=5 getsTick=None result=5 expected=5 PASS sha256=b1ce4b62e0d5e2721a0231aaaa4f05583847237e76d80de93553521d965c48d0
+case 055 tick_size_min inputs=paysTick=None getsTick=7 result=7 expected=7 PASS sha256=c0038339eb6694c2aaf3be4de0bad83974817867aab29868cdc03e4af92d47c5
+case 056 tick_size_min inputs=paysTick=5 getsTick=7 result=5 expected=5 PASS sha256=e7998cf0b2a423448c6779654278b6f07467c3d8c36cee73c6dbf4f5ebf607ed
+case 057 tick_size_min inputs=paysTick=7 getsTick=5 result=5 expected=5 PASS sha256=664ef2615c5af5a9a91e90c311af904e123cf3b6abddc2de75988e711098b592
+case 058 tick_size_min inputs=paysTick=16 getsTick=16 result=16 expected=16 PASS sha256=86493aa5dc35cf9eaa8d3a11daa3473d3f0d1cbb51ca35a68c1d8033acb0c123
+case 059 tick_size_min inputs=paysTick=3 getsTick=16 result=3 expected=3 PASS sha256=14a196438d8f8dfc464b80827e4e5a03910895e02db716bea99fa62486a3bcdf
+case 060 tick_size_min inputs=paysTick=16 getsTick=3 result=3 expected=3 PASS sha256=72c71c163eeaf1d197b57595577be19fd20319ac27b5552d8a233ece43dea082
+case 061 tick_rounded_side inputs=sell=1 gets=100 pays=None rate=1/2 result=50 expected=50 PASS sha256=78d6268d62d68b736dc5bbcf760fec721bf4dc6407c2c66396d1d610fa30bd86
+case 062 tick_rounded_side inputs=sell=1 gets=100 pays=None rate=1/3 result=100/3 expected=100/3 PASS sha256=9066afcd81934e3655f0ff57d2c417c404bdae83f771104ae96386243e986c61
+case 063 tick_rounded_side inputs=sell=0 gets=None pays=50 rate=1/2 result=100 expected=100 PASS sha256=ef1582907400beb8d176b933eddea08c180702299a92229f9bdccf485072a43e
+case 064 tick_rounded_side inputs=sell=0 gets=None pays=50 rate=3 result=50/3 expected=50/3 PASS sha256=f1c80a9398ab184d05435a85f58af34cda95d2f82fac1a3449f4853cd4502e1c
+case 065 cross_remainder_buy inputs=out=100 actualOut=40 rate=1/2 result=remOut=60 remIn=30 expected=remOut=60 remIn=30 PASS sha256=b544a0a4dfafaac74973b4bbd6a90ea7824a93621b9264eec1471ada0eff0640
+case 066 cross_remainder_buy inputs=out=100 actualOut=100 rate=1/2 result=remOut=0 remIn=0 expected=remOut=0 remIn=0 PASS sha256=d9d0fa05b53a069a705b407b9559eacad22678c36240ecb8e1abc8b3630e160d
+case 067 cross_remainder_buy inputs=out=100 actualOut=0 rate=1/2 result=remOut=100 remIn=50 expected=remOut=100 remIn=50 PASS sha256=02c7d4b66d546e750245a4d01948c45f39224d5743a26cacd3532eb09065db54
+case 068 cross_remainder_buy inputs=out=90 actualOut=30 rate=1/3 result=remOut=60 remIn=20 expected=remOut=60 remIn=20 PASS sha256=3705b0f36fe06f829a586b3ceeabbfaee1871316d0092e412fc50032f6956dbf
+case 069 cross_remainder_buy inputs=out=10 actualOut=9 rate=3 result=remOut=1 remIn=3 expected=remOut=1 remIn=3 PASS sha256=8e5677aa8e6de243f6bfd5b87f6c50a0ef8213f3971b8c2cbc5319b57d9b8bbc
+case 070 cross_remainder_buy inputs=out=7 actualOut=2 rate=2/7 result=remOut=5 remIn=10/7 expected=remOut=5 remIn=10/7 PASS sha256=796f859fcb7894ba6c31b5ba443cb6ff8739eb9f849678adbaaeadd741b70790
+case 071 cross_remainder_sell_native inputs=in=100 actualIn=40 rate=1/2 fixReducedV1=1 outNative=1 result=120 expected=120 PASS sha256=5b0861f91fc79e318360be302b7471825389c01a5a45315d393f339260b2c9c5
+case 072 cross_remainder_sell_native inputs=in=100 actualIn=40 rate=1/2 fixReducedV1=0 outNative=1 result=120 expected=120 PASS sha256=3550685d06d7642b98234d2f0791ff970f1a8196f62e042bde46493ae77572f9
+case 073 cross_remainder_sell_native inputs=in=10 actualIn=9 rate=3 fixReducedV1=1 outNative=1 result=0 expected=0 PASS sha256=ddecbbd6d58826e19569f390f417ac643427e75c35370e275c849e7f39158994
+case 074 cross_remainder_sell_native inputs=in=10 actualIn=9 rate=3 fixReducedV1=0 outNative=1 result=1 expected=1 PASS sha256=6330669ff0521b3dcab6e85160faa080ba899a04e809c37b7391e4270b808f50
+case 075 cross_remainder_sell_native inputs=in=7 actualIn=2 rate=2/7 fixReducedV1=1 outNative=1 result=17 expected=17 PASS sha256=f1491881e751eb3012e2f5c4229443441ea1e9c4c61950578f8fef80c84f1d7d
+case 076 cross_remainder_sell_native inputs=in=7 actualIn=2 rate=2/7 fixReducedV1=0 outNative=1 result=18 expected=18 PASS sha256=4d80ca4e6e129e3175a74689e7b8d2c6278ddd00bccd6f87c7d5fc46a0ae7b1a
+case 077 cross_remainder_sell_native inputs=in=100 actualIn=100 rate=1/2 fixReducedV1=1 outNative=1 result=0 expected=0 PASS sha256=0309bf88a9f0f11f74b6abf93edabcbf1d8eea966b4163e109fbbb077e97ebcd
+case 078 cross_outcome inputs=remIn=0 remOut=5 result=fully_crossed expected=fully_crossed PASS sha256=08fa0de73ca87ec6d99d5620909a291499ac3327e9ccd0426ff25622564e13d4
+case 079 cross_outcome inputs=remIn=5 remOut=0 result=fully_crossed expected=fully_crossed PASS sha256=23de9faef906cee6103e12e08344e35e5706ec79181f361458897ac37b28c781
+case 080 cross_outcome inputs=remIn=0 remOut=0 result=fully_crossed expected=fully_crossed PASS sha256=695d645cba7104c3070025719b4fd400217e01344e0eb424594cce6cd4d48de9
+case 081 cross_outcome inputs=remIn=5 remOut=5 result=place expected=place PASS sha256=d8118b02278e8aae78dc82355cd8a091cc0d94f7f6e6b594553e53ebe42b23d0
+case 082 cross_outcome inputs=remIn=-1 remOut=5 result=tefINTERNAL expected=tefINTERNAL PASS sha256=d433a4bd1c1eb83e2c17d20660323222e1b392e801790faed1fa8f979da0117d
+case 083 cross_outcome inputs=remIn=5 remOut=-1 result=tefINTERNAL expected=tefINTERNAL PASS sha256=63235e8b4efb695b94172f08ee3279682862e6c62b4010bbdaad40a87412e2d2
+case 084 fok_ioc_remainder inputs=fok=1 ioc=0 crossed=1 fix1578=1 immKilled=1 result=tecKILLED expected=tecKILLED PASS sha256=fed3933d413bec6b6845ad6accbd900517ff0d4110ff12d05ff0fbe31f48ad2d
+case 085 fok_ioc_remainder inputs=fok=1 ioc=0 crossed=0 fix1578=1 immKilled=1 result=tecKILLED expected=tecKILLED PASS sha256=fb3938dda84804294395e59aa0c2a7389676a04702c5044e6f479c1ff545cd52
+case 086 fok_ioc_remainder inputs=fok=1 ioc=0 crossed=1 fix1578=0 immKilled=1 result=tesSUCCESS_killed_unplaced expected=tesSUCCESS_killed_unplaced PASS sha256=f40385ff763168bbed103f88e5b51b45ddca1d3d048f4ec8227c0671433d50d0
+case 087 fok_ioc_remainder inputs=fok=0 ioc=1 crossed=0 fix1578=1 immKilled=1 result=tecKILLED expected=tecKILLED PASS sha256=1ff1c917e69abaa06a5a41fa0e5d1dd0bc1883a98f36187f8abaeee889a65caa
+case 088 fok_ioc_remainder inputs=fok=0 ioc=1 crossed=1 fix1578=1 immKilled=1 result=tesSUCCESS_remainder_cancelled expected=tesSUCCESS_remainder_cancelled PASS sha256=7dde948a7180ccfb91c1b7f92cb897ca3748034d55285a2ed8547490763f3368
+case 089 fok_ioc_remainder inputs=fok=0 ioc=1 crossed=0 fix1578=1 immKilled=0 result=tesSUCCESS_remainder_cancelled expected=tesSUCCESS_remainder_cancelled PASS sha256=33da3fdfd206f6d702656aab218b126ba32d66eb7a9c8545a0ea3bb87a08e9ba
+case 090 fok_ioc_remainder inputs=fok=0 ioc=0 crossed=0 fix1578=1 immKilled=1 result=place_remainder expected=place_remainder PASS sha256=50d6f35483de7593e5c6b77d7d1c60b38024fdbbe000443c028580b86dbce00b
+case 091 fok_ioc_remainder inputs=fok=0 ioc=0 crossed=1 fix1578=0 immKilled=0 result=place_remainder expected=place_remainder PASS sha256=b89b5163c1e1b4a4920261d20ccdcd3e9dbd4d81810bcf5f0cb8556dc1db105c
+case 092 fok_sandbox inputs=fok=1 fullyCrossed=1 result=apply_cross expected=apply_cross PASS sha256=cabc92f92bd1e717578637d36504385e6af2e31109c06204974898465d95a29e
+case 093 fok_sandbox inputs=fok=1 fullyCrossed=0 result=apply_cancel_sandbox_only expected=apply_cancel_sandbox_only PASS sha256=76108245d51645bd3df177f0bf8b353b5885a3b0138df957a7740ade1c21bf27
+case 094 fok_sandbox inputs=fok=0 fullyCrossed=0 result=apply_cross_and_place expected=apply_cross_and_place PASS sha256=2588d901bc8c096a81981ace25291e0622a0db89204cc40935ea9c07eac0492f
+case 095 fok_sandbox inputs=fok=0 fullyCrossed=1 result=apply_cross expected=apply_cross PASS sha256=c46390bcb099b08da43f1562fae930ef1d1a2f18e26ee71d309d542e49b9b21b
+case 096 offer_expiry inputs=parentClose=9 expiration=10 depositPreauth=1 result=not_expired expected=not_expired PASS sha256=b6d40f277f05d3b6a87226d2b76c57e1fd6b6c7b5cc94cc934386b331436b434
+case 097 offer_expiry inputs=parentClose=10 expiration=10 depositPreauth=1 result=tecEXPIRED expected=tecEXPIRED PASS sha256=23a98ba74e6cecba9b0ce308c5b8ccd1a2383c79b2e7a12486f797c868c8870b
+case 098 offer_expiry inputs=parentClose=11 expiration=10 depositPreauth=1 result=tecEXPIRED expected=tecEXPIRED PASS sha256=251ad9da8d5bcf1381910f04ea7b959d22029d5e3059263285c592b36a660d35
+case 099 offer_expiry inputs=parentClose=10 expiration=10 depositPreauth=0 result=tesSUCCESS_noop expected=tesSUCCESS_noop PASS sha256=908e6032aab8f3116953e6d5cfec2b4fe02d81fd9db84220e210d6ed67662730
+case 100 offer_expiry inputs=parentClose=11 expiration=10 depositPreauth=0 result=tesSUCCESS_noop expected=tesSUCCESS_noop PASS sha256=1fe4a12829d0f826cb16d1da60ca4103e26a709193d3d624f16b86f6523c52b3
+case 101 offer_expiry inputs=parentClose=100 expiration=None depositPreauth=1 result=not_expired expected=not_expired PASS sha256=fe5f14064a08c6d29ee37d2a77a25ff9e5a3238feaef8052574654c71f491b46
+case 102 offer_expiry inputs=parentClose=0 expiration=1 depositPreauth=1 result=not_expired expected=not_expired PASS sha256=aec61a3bcb340b8382b1d0b8c10eb32a22e8777d91454d4a6f4522cb40e39a1e
+case 103 create_cancel_before_expiry inputs=expired=1 cancelFound=1 depositPreauth=0 result=cancel_deleted_then_expired expected=cancel_deleted_then_expired PASS sha256=95effff4514ae298f166647f0bec1ccfc70dbbf05f0d68b86e8418e114dffd45
+case 104 create_cancel_before_expiry inputs=expired=1 cancelFound=0 depositPreauth=0 result=expired_no_cancel expected=expired_no_cancel PASS sha256=dae1e8cba22f449bed1154800bf61a6ae84e10d71f74f8ab66105b96bec43f9a
+case 105 create_cancel_before_expiry inputs=expired=0 cancelFound=1 depositPreauth=0 result=cancel_deleted_then_cross expected=cancel_deleted_then_cross PASS sha256=3bbb53537d02f59c08eea45e86564fcb2f563b305342d3b284424514c7b2ebc8
+case 106 create_cancel_before_expiry inputs=expired=0 cancelFound=0 depositPreauth=0 result=cross_no_cancel expected=cross_no_cancel PASS sha256=05919580082f497456990502fae8655bea2f98618fdc5010d0b3771d7b36dc65
+case 107 create_cancel_before_expiry inputs=expired=1 cancelFound=1 depositPreauth=1 result=tecEXPIRED_preclaim_cancel_not_reached expected=tecEXPIRED_preclaim_cancel_not_reached PASS sha256=7f676b5bfa47a873d2131450c55565a77269313a13fb91fad96f2311161b89d5
+case 108 create_cancel_before_expiry inputs=expired=1 cancelFound=0 depositPreauth=1 result=tecEXPIRED_preclaim expected=tecEXPIRED_preclaim PASS sha256=8409c539fe64779047299f424995680b632dee73299855bfd03ea53ed2d519f8
+case 109 offer_preclaim inputs=frozen=1 fundsGets=100 acctSeq=10 cancel=None domainOk=1 result=tecFROZEN expected=tecFROZEN PASS sha256=9cd7396ca379129ff8f074282ffa3dd234c0433e0f204510eaf34bd58a7a79d5
+case 110 offer_preclaim inputs=frozen=0 fundsGets=0 acctSeq=10 cancel=None domainOk=1 result=tecUNFUNDED_OFFER expected=tecUNFUNDED_OFFER PASS sha256=82591901bd4903b8c2fdba60b94efb8010fd6deb4a5d0532bdc5f5f03061ec56
+case 111 offer_preclaim inputs=frozen=0 fundsGets=-5 acctSeq=10 cancel=None domainOk=1 result=tecUNFUNDED_OFFER expected=tecUNFUNDED_OFFER PASS sha256=795bf86ca434aed46c264e1f49b475d6166d25c26cb0563a96dea761ccc9a2ca
+case 112 offer_preclaim inputs=frozen=0 fundsGets=1 acctSeq=10 cancel=None domainOk=1 result=tesSUCCESS expected=tesSUCCESS PASS sha256=75025c4df389437113e32e5513917c11ee8d3efcbb079ea09ef19c0aa6cf3613
+case 113 offer_preclaim inputs=frozen=0 fundsGets=100 acctSeq=10 cancel=10 domainOk=1 result=temBAD_SEQUENCE expected=temBAD_SEQUENCE PASS sha256=ce6dc9250811a348f8d3cfc19508efd3c195a91db5fea12fe727db5338413cfa
+case 114 offer_preclaim inputs=frozen=0 fundsGets=100 acctSeq=10 cancel=11 domainOk=1 result=temBAD_SEQUENCE expected=temBAD_SEQUENCE PASS sha256=0cdf263f61e32fc67c004add5f1cadb38a35106c3286b10f20c2011ba3207daf
+case 115 offer_preclaim inputs=frozen=0 fundsGets=100 acctSeq=10 cancel=9 domainOk=1 result=tesSUCCESS expected=tesSUCCESS PASS sha256=3d78c03c0ae1dcc637348859984b705c10d64e13cbd0a704b0df05462f4bc6e5
+case 116 offer_preclaim inputs=frozen=0 fundsGets=100 acctSeq=10 cancel=None domainOk=0 result=tecNO_PERMISSION expected=tecNO_PERMISSION PASS sha256=4b9712117f00080745f122b0a95293b2c7807a4f982b08a0d9515a5b0d421289
+case 117 offer_preclaim inputs=frozen=1 fundsGets=0 acctSeq=10 cancel=99 domainOk=0 result=tecFROZEN expected=tecFROZEN PASS sha256=e3e384b2e88d08a7650cfbb4134497377c76f4da916fef809f58e833fabc43f7
+case 118 offer_preclaim_order inputs=expired=1 depositPreauth=1 acceptOk=0 domainOk=0 result=tecEXPIRED expected=tecEXPIRED PASS sha256=71d21c1ec4b8f0e653da31096d71acb5e42502e29b7deb333bf4a387382a3d8c
+case 119 offer_preclaim_order inputs=expired=1 depositPreauth=0 acceptOk=0 domainOk=0 result=tesSUCCESS_expired_noop_preclaim expected=tesSUCCESS_expired_noop_preclaim PASS sha256=1a2ef8769fed0d20b249ef09d91865afbcf96722c8360ffe253f9ccb502170ef
+case 120 offer_preclaim_order inputs=expired=0 depositPreauth=1 acceptOk=0 domainOk=0 result=checkAcceptAsset_result expected=checkAcceptAsset_result PASS sha256=086c2fe41895ca18595ad2e1836a1e44fe0a6b4c71760780f785c3529ecbbf9b
+case 121 offer_preclaim_order inputs=expired=0 depositPreauth=1 acceptOk=1 domainOk=0 result=tecNO_PERMISSION expected=tecNO_PERMISSION PASS sha256=a05381d1ac4a2524f599b43a32eec5287a0a3d87f1adf3711488b650672850bc
+case 122 offer_preclaim_order inputs=expired=0 depositPreauth=1 acceptOk=1 domainOk=1 result=tesSUCCESS expected=tesSUCCESS PASS sha256=df865c1f538296fab902eab985bdaa2802cff2bc7da2226b58c123ae4c925e85
+case 123 flowcross_unfunded_recheck inputs=inBalance=0 result=tecUNFUNDED_OFFER expected=tecUNFUNDED_OFFER PASS sha256=b011e7b08e0b1c7c57cee191db2e026ac8d8bdf2d8c72d59767e37e7b171853f
+case 124 flowcross_unfunded_recheck inputs=inBalance=-1 result=tecUNFUNDED_OFFER expected=tecUNFUNDED_OFFER PASS sha256=009715ef55e32ffd240e171c4e93bc61ea2c7c81a7c3e9caddb102736d7cbc08
+case 125 flowcross_unfunded_recheck inputs=inBalance=1 result=cross expected=cross PASS sha256=6bea20a6c8376b16b2bb53b466de13fc969e0946490a3e1c2476f26ad3f8b48c
+case 126 flowcross_unfunded_recheck inputs=inBalance=100 result=cross expected=cross PASS sha256=b47856bfb78e6b3a66152b63aaaf0278ee33d9c974ce8ab177ced162ea65bb0a
+case 127 cross_exhausted inputs=takerBalanceAfter=0 result=remainder_cleared expected=remainder_cleared PASS sha256=f9248d7909b3ceaa5419bdd48e1c8355062d932cb79bf5c1f48a4e2b30c7f336
+case 128 cross_exhausted inputs=takerBalanceAfter=-1 result=remainder_cleared expected=remainder_cleared PASS sha256=c180361ea20d8875b5786e4832644b745f43e1f1e0e3c9456549d394db115363
+case 129 cross_exhausted inputs=takerBalanceAfter=1 result=remainder_kept expected=remainder_kept PASS sha256=8982657ab7d6c9eb85ce595550c945e0666fb63d2c3cc952e0cdfaa515104a54
+case 130 transfer_rate_sendmax inputs=in=100 rate=11/10 native=0 isIssuer=0 balance=1000 result=110 expected=110 PASS sha256=c829b6c74a6f3a2e206a949a4b36728492584b23363d8241b96627216c142859
+case 131 transfer_rate_sendmax inputs=in=100 rate=11/10 native=0 isIssuer=1 balance=1000 result=100 expected=100 PASS sha256=87ba7e318f7b41b1ddadc82ed9557d5701c17048c387ec68833f8c420221ec2f
+case 132 transfer_rate_sendmax inputs=in=100 rate=11/10 native=1 isIssuer=0 balance=1000 result=100 expected=100 PASS sha256=e6484c67669ffc83b030e1e10d1b29ec61ff97c71c4bc8e318bc87a078e3c891
+case 133 transfer_rate_sendmax inputs=in=100 rate=1 native=0 isIssuer=0 balance=1000 result=100 expected=100 PASS sha256=f88181a45c13e3eb70ee5100a29c73ac86410b2f0feed2b37f1acba64b73555a
+case 134 transfer_rate_sendmax inputs=in=100 rate=2 native=0 isIssuer=0 balance=150 result=150 expected=150 PASS sha256=519a3f569d53ec579eb00438f46493fba1a31a954f002a578e0d9a4fb14b78b3
+case 135 transfer_rate_sendmax inputs=in=100 rate=2 native=0 isIssuer=0 balance=250 result=200 expected=200 PASS sha256=cee0af61cc4fd1a5e920d46c74a8bbe1a0b282336ee0ef889b101e343d68c693
+case 136 threshold_uncapped_sendmax inputs=out=50 sendMaxUncapped=200 balance=150 passive=0 result=1/4 expected=1/4 PASS sha256=82a53ae766be63be31b60b4d477740890ad59f961e012c80e282ac580f4a90a1
+case 137 threshold_uncapped_sendmax inputs=out=50 sendMaxUncapped=200 balance=150 passive=1 result=better_than_1/4 expected=better_than_1/4 PASS sha256=0e074592e048a6d15d8bc908cc0076e1509c9515d23b353340c042af04ef5e3a
+case 138 threshold_uncapped_sendmax inputs=out=50 sendMaxUncapped=100 balance=1000 passive=0 result=1/2 expected=1/2 PASS sha256=5ebc2457ffe2036e327e106423950ccb5b4cf80b6574e8c1e00ae4482a3427a7
+case 139 sell_deliver_cap inputs=sell=1 outNative=1 result=cMaxNative expected=cMaxNative PASS sha256=3628a1d326d05c74d6f90e941ebc87e47f25ff5adf587625aa69d22fd837877f
+case 140 sell_deliver_cap inputs=sell=1 outNative=0 result=cMaxValue/2 expected=cMaxValue/2 PASS sha256=20ea64164e2f3370fa01bb970c6771229e6828a628edf974eac13214a689248d
+case 141 sell_deliver_cap inputs=sell=0 outNative=1 result=takerOut expected=takerOut PASS sha256=4674477641cbbea765326d39e9cd4db19f4d8d7daf094c9eaac0ff7f21667560
+case 142 sell_deliver_cap inputs=sell=0 outNative=0 result=takerOut expected=takerOut PASS sha256=0eeb4c6520556317d5507ca5832bbb9aa755071525dd88a7b3ba854fcaa85457
+case 143 partial_payment_arg inputs=fok=1 result=no_partial expected=no_partial PASS sha256=956a39b5f249e225eeb04425ef48328e984e0ad1cf4785398f8fc09aaeb80761
+case 144 partial_payment_arg inputs=fok=0 result=partial_allowed expected=partial_allowed PASS sha256=1bf424cc9cdcc7a9ace2f4a043078e77f9ff520c1ec77c739eddf90a7f6a7f2e
+case 145 cross_paths inputs=inNative=0 outNative=0 result=default+xrp_intermediate expected=default+xrp_intermediate PASS sha256=fa94feb282f0f6394a5987f05328ef832276aada80e06c933ad842e14e23156f
+case 146 cross_paths inputs=inNative=1 outNative=0 result=default_only expected=default_only PASS sha256=159724f233a3d3d107c82b22765ad6e97fa2440b21364898bc883d02c0467a37
+case 147 cross_paths inputs=inNative=0 outNative=1 result=default_only expected=default_only PASS sha256=31a42ba8612e9072d109579aab9d0911ce38c0453dc567b0f30b1b7f9ef5b788
+case 148 reserve_gate inputs=priorBalance=50 reserve=100 crossed=0 result=tecINSUF_RESERVE_OFFER expected=tecINSUF_RESERVE_OFFER PASS sha256=1643a981fc50fb0fa4615160ad06bbc599b4958a8dad2baa1c7b1f5e7bbbcd86
+case 149 reserve_gate inputs=priorBalance=50 reserve=100 crossed=1 result=tesSUCCESS_remainder_not_placed expected=tesSUCCESS_remainder_not_placed PASS sha256=71835178ebd4866970b0fa7f2ef18d337512fc0fa0ec072d51a340c00ecffe1e
+case 150 reserve_gate inputs=priorBalance=100 reserve=100 crossed=0 result=place expected=place PASS sha256=79f6cdb112c1b07d89f6201fa6361accae7b9236b81a24c4a19b45270edf6c33
+case 151 reserve_gate inputs=priorBalance=150 reserve=100 crossed=0 result=place expected=place PASS sha256=7805db4a438840b664560b102fad22d4ee4f4bc484d41e7680d0b40a9cc2e645
+case 152 reserve_gate inputs=priorBalance=99 reserve=100 crossed=1 result=tesSUCCESS_remainder_not_placed expected=tesSUCCESS_remainder_not_placed PASS sha256=d02f10bdd525281b800662155dc8cdd5f62b783539665497fcfd6128281bcdc8
+case 153 owner_count_delta inputs=action=place result=1 expected=1 PASS sha256=055fe2e10699d7655daabc718e1697fb8eb58dbaf6a5e0c6bc51f0f0daf7ab52
+case 154 owner_count_delta inputs=action=cancel_delete result=-1 expected=-1 PASS sha256=0685c643c6d9b24ee06ded27fc3083b79e13bff5b86221ab1a02501e2459ffb2
+case 155 owner_count_delta inputs=action=fully_crossed result=0 expected=0 PASS sha256=df577fe0aa9dfa084c8d2ff4e9ab0c110fe7af41507b3c83b8132c2fdcf9e612
+case 156 owner_count_delta inputs=action=ioc_remainder result=0 expected=0 PASS sha256=995fabd3fd9742b8b4f16582c78583be5b2f806003e9627f79b97b065296bc23
+case 157 owner_count_delta inputs=action=fok_killed result=0 expected=0 PASS sha256=0fc0ed0261dc1f942182722646255e40190427a0bee24991446755459884b001
+case 158 owner_count_delta inputs=action=expired_noop result=0 expected=0 PASS sha256=cd9a4f9f00fac108fe95255538fdf322a73c507841e7f22b741bf226fca9306c
+case 159 offer_cancel inputs=offerSeq=0 acctSeq=10 found=1 result=temBAD_SEQUENCE expected=temBAD_SEQUENCE PASS sha256=8fa20fb8c0681dd14a0f7d2b4c27b216088c30c78b7a5d11e0c16357303475d0
+case 160 offer_cancel inputs=offerSeq=10 acctSeq=10 found=1 result=temBAD_SEQUENCE expected=temBAD_SEQUENCE PASS sha256=c136af11bf32a196cdba599e61ef3463bdf4b6f5ca7ace3d9142878fa97a0596
+case 161 offer_cancel inputs=offerSeq=11 acctSeq=10 found=0 result=temBAD_SEQUENCE expected=temBAD_SEQUENCE PASS sha256=272ce77325a42c5ea3abb89b27a63264cbec0135a0e15be9ea3b085fe90d3088
+case 162 offer_cancel inputs=offerSeq=9 acctSeq=10 found=1 result=offer_deleted expected=offer_deleted PASS sha256=0ec27e5e21eab9180e44708feb6d91db5c7c7534b1ea04867f9f10f5ba83d5e0
+case 163 offer_cancel inputs=offerSeq=9 acctSeq=10 found=0 result=tesSUCCESS_missing expected=tesSUCCESS_missing PASS sha256=b230baead20bd5d138d474e799174b8e821de58256b4fd51a45ab7a81a37b4be
+case 164 offer_cancel inputs=offerSeq=1 acctSeq=2 found=0 result=tesSUCCESS_missing expected=tesSUCCESS_missing PASS sha256=43ab5f405a9a4e86f8db2b01f523bc370fce8e6db053e6e3c80b752c91cf7b41
+case 165 domain_feature_gate inputs=domainField=1 permissionedDEX=0 result=reject_extra_features expected=reject_extra_features PASS sha256=83afa99a3ebf93c7b8de96d31990113fa3467b0cf5b74d11008eea5a860e8969
+case 166 domain_feature_gate inputs=domainField=1 permissionedDEX=1 result=allowed expected=allowed PASS sha256=57968aef8f1f650031220def29aebbadf7ea2dcf55bd2c9a33d8b96c353c10e8
+case 167 domain_feature_gate inputs=domainField=0 permissionedDEX=0 result=allowed expected=allowed PASS sha256=fbe181c1e07ab49a94616671f4661dc7393857c529b698fbd64580105b9d079c
+case 168 domain_feature_gate inputs=domainField=0 permissionedDEX=1 result=allowed expected=allowed PASS sha256=cee9df4a800c0131d8396ec13be161ca6d59d4df32eff80c0dd0f890a8bd082d
+case 169 hybrid_flag_mask inputs=permissionedDEX=1 result=tfHybrid_allowed expected=tfHybrid_allowed PASS sha256=db97753bba9a03e04d5e978d75546ccbceda419af572781ff60e65ae43330d10
+case 170 hybrid_flag_mask inputs=permissionedDEX=0 result=tfHybrid_masked_invalid expected=tfHybrid_masked_invalid PASS sha256=61c6748a82344eb2a93c3c4b0715ba6bf801dee5044518d1a6577497123f4dd2
+case 171 hybrid_books inputs=hybrid=1 result=domain_book+open_book_additional expected=domain_book+open_book_additional PASS sha256=63b4c56aa9d480cc0d24704859a3e2442d33b3fc7addc3d2d18120b6e908bace
+case 172 hybrid_books inputs=hybrid=0 result=single_book expected=single_book PASS sha256=8a29f34d5ab17be620d0f8edb746a6582c133c677b37d683a2072707eac07d12
+case 173 placed_offer_flags inputs=passive=0 sell=0 hybrid=0 result=0x00000 expected=0x00000 PASS sha256=5194404818e76de9353916804592357b40e8c697a91a2604330a6ed26c53d221
+case 174 placed_offer_flags inputs=passive=1 sell=0 hybrid=0 result=0x10000 expected=0x10000 PASS sha256=ef17ac19ea720fba79929889764b12b8001a6a7461ce2c1accf34784683e752d
+case 175 placed_offer_flags inputs=passive=0 sell=1 hybrid=0 result=0x20000 expected=0x20000 PASS sha256=fc1f5a4c5ff23a30cf5db0ae973669e1faa623df2862e1c45022f48dcf7dc059
+case 176 placed_offer_flags inputs=passive=0 sell=0 hybrid=1 result=0x40000 expected=0x40000 PASS sha256=3d15754deed625e638243cadc4de40db5a899abcf66250e3890ac5f00576e954
+case 177 placed_offer_flags inputs=passive=1 sell=1 hybrid=1 result=0x70000 expected=0x70000 PASS sha256=9fda3de27634cf63d5b20c807b635edbf31c8b4176bc11b89efce508694bb064
+case 178 placed_offer_flags inputs=passive=1 sell=1 hybrid=0 result=0x30000 expected=0x30000 PASS sha256=50c44760fe45a9e9aeb83dadb1e58ee9a302ea6257607c87fb9d2c36a4ed29ca
+case 179 book_original_rate inputs=originalRate=1/2 remainderRate=1/3 result=1/2 expected=1/2 PASS sha256=bef68738182d622111c704cda7f602f1317d32682858d9a0a2a60e44cf0e23b3
+case 180 book_original_rate inputs=originalRate=2 remainderRate=2 result=2 expected=2 PASS sha256=4d8bdd3ec065faf93a1d0478912b0c159973500ff2242dd889d32bee51f66ed3
+case 181 removable_offers inputs=staleCount=0 result=none_deleted expected=none_deleted PASS sha256=3a3f2340fcd3dcfa1994fc51a74282fb8006ac34b372a6ff1283f1fa7fdce613
+case 182 removable_offers inputs=staleCount=1 result=deleted_both_sandboxes expected=deleted_both_sandboxes PASS sha256=6d439bccf6e8de38040bbb0392ffd622b3e2b009025dfb75f944f77564daa492
+case 183 removable_offers inputs=staleCount=3 result=deleted_both_sandboxes expected=deleted_both_sandboxes PASS sha256=998ac68d95080c2588ee8493ca520294401572ff7f90fa0e921d7d91b71ee887
+dex_harness: cases=183 failures=0 distinct_digests=183
+dex_harness: distinct_vectors=183
+dex_harness: ALL CHECKS PASSED
