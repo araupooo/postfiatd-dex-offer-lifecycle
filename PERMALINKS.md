@@ -2,9 +2,9 @@
 
 Pinned source: https://github.com/postfiatorg/postfiatd/tree/0085a1ff885d6a446369cf73a4430f75af22be55
 
-- Pack HEAD commit: `__PACK_HEAD__`
-- CI run URL: `__CI_RUN_URL__`
-- Pages URL: `__PAGES_URL__`
+- Pack HEAD commit: `eb943c99785c7a65b3be715fffc858a6a0811f5b`
+- CI run URL: `https://github.com/araupooo/postfiatd-dex-offer-lifecycle/actions/runs/49061670270`
+- Pages URL: `https://araupooo.github.io/postfiatd-dex-offer-lifecycle/`
 - Repository: https://github.com/araupooo/postfiatd-dex-offer-lifecycle
 
 ## Claim sources
